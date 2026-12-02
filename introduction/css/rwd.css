@@ -1,87 +1,80 @@
-* {
-  box-sizing: border-box;
+@media screen and (max-width: 900px) {
+
+    .life-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .inspo-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    section {
+        width: 94%;
+        padding: 25px;
+    }
+
 }
 
-body {
-  font-family: "Lucida Sans", sans-serif;
-  font-size: 17px;
-}
+@media screen and (max-width: 600px) {
 
-.grid-container {
-  display: grid;
-  grid-template-areas:
-    'header'
-    'menu'
-    'main'
-    'facts'
-    'footer';
-  background-color: white;
-  gap: 10px;  
-}
+    /* Navigation */
 
-.header {
-  grid-area: header;
-  background-color: purple;
-  text-align: center;
-  color: #ffffff;
-}
+    .nav-links {
+        gap: 12px;
+    }
 
-.header > h1 {
-  font-size: 40px;
-}
+    .nav-links a {
+        font-size: 12px;
+    }
 
-.menu {
-  grid-area: menu;
-  }
-  
-.menu ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-}
+    .about-layout {
+        flex-direction: column;
+    }
 
-.menu li {
-  padding: 8px;
-  margin-bottom: 7px;
-  background-color: #33b5e5;
-  color: #ffffff;
-}
+    .profile-image-frame {
+        order: -1;
+        flex-basis: auto;
+    }
 
-.menu li:hover {
-  background-color: #0099cc;
-}
-  
-.content {
-  grid-area: main;
-}
+    .profile-image-frame img {
+        height: 280px;
+    }
 
-.content > h1 {
-  font-size: 30px;
-  margin-bottom: 7px;
-}
+    section {
+        width: 95%;
+        padding: 20px;
+        margin: 25px auto;
+    }
 
-.content > p {
-  margin-bottom: 7px;
-}
+    .section-heading {
+        font-size: 24px;
+    }
 
-.facts {
-  grid-area: facts;
-  border: 1px solid #0099cc;
-  background-color: beige;
-  padding: 10px;
-}
+    .about-copy h1 {
+        font-size: 30px;
+    }
 
-.facts > h2 {
-  font-size: 20px;
-}
+    .life-gallery-grid {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
 
-.facts li {
-  margin-bottom: 5px;
-}
+    .inspo-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
 
-.footer {
-  grid-area: footer;
-  background-color: #0099cc;
-  color: #ffffff;
-  text-align: center;
+    .gallery-image img {
+        height: 250px;
+    }
+
+    .inspo-row img {
+        height: 160px;
+    }
+
+    #musicButton {
+        bottom: 12px;
+        right: 12px;
+        font-size: 12px;
+    }
+
 }
