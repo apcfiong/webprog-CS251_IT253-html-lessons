@@ -299,3 +299,67 @@ section {
 #closeViewer:hover {
     color: #38bdf8;
 }
+
+#education .info-card ul {
+    padding-left: 20px;
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+#education .info-card li {
+    padding-left: 3px;
+    margin-bottom: 6px;
+    line-height: 1.5;
+}
+
+#education .info-card li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ========================================
+   INDIVIDUAL CARD BACKGROUND IMAGES
+======================================== */
+
+.info-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #dfc900;
+    border: 2px solid #111827;
+}
+
+/* Dark overlay for text readability */
+.info-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background-color: rgba(17, 24, 39, 0.75);
+}
+
+.current-education {
+    background-image: url("../images/card.jpg");
+}
+
+.previous-education {
+    background-image: url("../images/card.jpg");
+}
+
+.achievements {
+    background-image: url("../images/card.jpg");
+}
+
+.experience-1 {
+    background-image: url("../images/card.jpg");
+}
+
+.experience-2 {
+    background-image: url("../images/card.jpg");
+}
