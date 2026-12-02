@@ -3,6 +3,8 @@ const musicButton = document.getElementById("musicButton");
 const musicStatus = document.getElementById("musicStatus");
 const musicDescription = document.getElementById("musicDescription");
 
+const songTitle = "Song Title";
+
 if (music && musicButton && musicStatus && musicDescription) {
 
     musicButton.addEventListener("click", function () {
@@ -12,9 +14,8 @@ if (music && musicButton && musicStatus && musicDescription) {
             music.play()
                 .then(function () {
 
-                    musicStatus.textContent = "NOW PLAYING: Song Title";
-                    musicDescription.textContent =
-                        "Currently playing my chosen song. Enjoy listening~";
+                    musicStatus.textContent = "NOW PLAYING:";
+                    musicDescription.textContent = songTitle;
 
                     musicButton.textContent = "Ⅱ PAUSE";
 
@@ -22,9 +23,6 @@ if (music && musicButton && musicStatus && musicDescription) {
                 .catch(function (error) {
 
                     console.log("Unable to play music:", error);
-
-                    musicDescription.textContent =
-                        "Unable to play the song. Please check the audio file.";
 
                 });
 
@@ -41,5 +39,3 @@ if (music && musicButton && musicStatus && musicDescription) {
         }
 
     });
-
-}
