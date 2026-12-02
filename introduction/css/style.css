@@ -11,7 +11,7 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f5eaff;
+    background-color: #f5e12d;
     color: #24133d;
     line-height: 1.6;
 }
@@ -39,7 +39,7 @@ button {
     justify-content: flex-end;
     align-items: center;
 
-    background-color: #f5eaff;
+    background-color: #010233;
     padding: 15px 30px;
     border-bottom: 3px solid #d10482;
 }
@@ -67,7 +67,7 @@ button {
 
 .nav-links a {
     display: block;
-    color: #24133d;
+    color: #f5e12d;
     font-weight: bold;
     font-size: 14px;
     text-decoration: none;
