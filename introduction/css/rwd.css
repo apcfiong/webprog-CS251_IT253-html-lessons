@@ -1,4 +1,10 @@
+
 @media screen and (max-width: 900px) {
+
+    section {
+        width: 94%;
+        padding: 25px;
+    }
 
     .life-gallery-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -8,14 +14,32 @@
         grid-template-columns: repeat(2, 1fr);
     }
 
-    section {
-        width: 94%;
-        padding: 25px;
-    }
-
 }
 
 @media screen and (max-width: 600px) {
+
+    .navbar {
+        padding: 12px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    section {
+        width: 95%;
+        padding: 20px;
+        margin: 25px auto;
+    }
+
+    .section-heading {
+        font-size: 24px;
+    }
 
     .about-layout {
         flex-direction: column;
@@ -33,18 +57,21 @@
         height: 280px;
     }
 
-    section {
-        width: 95%;
-        padding: 20px;
-        margin: 25px auto;
-    }
-
-    .section-heading {
-        font-size: 24px;
+    .about-details {
+        grid-template-columns: 1fr;
     }
 
     .about-copy h1 {
         font-size: 30px;
+    }
+
+    .info-card-container {
+        flex-direction: column;
+    }
+
+    .info-card {
+        flex: 1 1 auto;
+        width: 100%;
     }
 
     .life-gallery-grid {
@@ -62,12 +89,6 @@
 
     .inspo-row img {
         height: 160px;
-    }
-
-    #musicButton {
-        bottom: 12px;
-        right: 12px;
-        font-size: 12px;
     }
 
 }
