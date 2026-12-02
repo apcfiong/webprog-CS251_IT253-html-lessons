@@ -1,282 +1,251 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fiona Ng // Dreamscape</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-          rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/flexbox.css">
-    <link rel="stylesheet" href="css/grid.css">
-    <link rel="stylesheet" href="css/rwd.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/flexbox.css">
+  <link rel="stylesheet" href="css/grid.css">
+  <link rel="stylesheet" href="css/rwd.css">
 </head>
-
 <body>
-
-    <audio id="backgroundMusic" loop>
-        <source src="audio/background-song.mp3" type="audio/mpeg">
-    </audio>
-    <script src="js/main.js"></script>
-    <script src="js/gallery.js"></script>
-    <nav class="navbar navbar-expand-lg site-nav sticky-top">
-        <div class="container-fluid site-nav-inner">
-
-            <button class="navbar-toggler" type="button"
-                    data-bs-toggle="collapse" data-bs-target="#mainNavigation"
-                    aria-controls="mainNavigation" aria-expanded="false"
-                    aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="mainNavigation">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#home">Me! Me! Me!</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#life-gallery">POV: Life</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#inspo-gallery">Inspo Galore</a></li>
-                </ul>
-            </div>
-        </div>
+  <header class="navbar">
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Me! Me! Me!</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">IT Experience</a></li>
+        <li><a href="#life-gallery">POV: Life</a></li>
+        <li><a href="#inspo-gallery">Inspo Galore</a></li>
+      </ul>
     </nav>
+  </header>
 
-    <main class="page-shell">
+  <main>
+    <section id="home">
+      <div class="about-layout">
+        <div class="about-copy">
+          <h1>
+            Hi there :0 I am ______
+            (I also go by Yona)
+          </h1>
 
-        <section id="home">
+          <p>
+            I am an aspiring technologist slash artist!
+            I pour whatever my chaotic mind wants to express itself.
+            I guess that's how you can get to know more about me;
+            in the manifestation of this website.
+            I'm a sucker for cool and vibrant themes that pop,
+            and I like to create designs that have a touch of fun to it,
+            whether through art or programs that I make.
+          </p>
 
-            <div class="about-layout">
-                <div class="about-copy">
+          <p>
+            Feel free to look around~
+          </p>
 
-                    <h1>Hi there :0 I am ______ (I also go by Yona)</h1>
+          <p>
+            <strong>COURSE:</strong> BS Information Technology
+          </p>
 
-                    <p>
-                        I am an aspiring technologist slash artist!
-                        I pour whatever my chaotic mind wants to express itself.
-                        I guess that's how you can get to know more about me;
-                        in the manifestation of this website.
-                        I'm a sucker for cool and vibrant themes that pop,
-                        and I like to create designs that have a touch of fun to it,
-                        whether through art or programs that I make.
-                    </p>
+          <div class="music-section">
+            <h3 id="musicStatus">PLAY MUSIC</h3>
 
-                    <p>Feel free to look around~</p>
+            <p id="musicDescription">
+              Click the button below to listen to my chosen song!
+            </p>
 
-                    <p>
-                        COURSE: BS Information Technology
-                    </p>
-
-                    <div class="music-section">
-
-                        <h3 id="musicStatus">PLAY MUSIC</h3>
-
-                        <p id="musicDescription">
-                            Click the button below to listen to my chosen song!
-                        </p>
-
-                        <button id="musicButton" type="button">
-                            ▶ PLAY
-                        </button>
-
-                    </div>
-
-                </div>
-
-                <div class="profile-image-frame">
-                    <img
-                        src="images/profile/profile.jpg"
-                        alt="My profile picture"
-                    >
-                </div>
-            </div>
-        </section>
-
-        <section id="education" class="content-window section-space">
-            <div class="window-bar">
-                <h2 class="window-title">EDUCATION / ACHIEVEMENTS</h2>
-                <div class="window-controls" aria-hidden="true"><span></span><span></span><span></span></div>
-            </div>
-
-            <div class="education-grid">
-                <article class="content-card education-card">
-                    <h3>College</h3>
-                    <p><strong>[School name]</strong></p>
-                    <p>Bachelor of Science in Information Technology</p>
-                    <p class="card-note">[Year started] – Present</p>
-                </article>
-
-                <article class="content-card education-card">
-                    <h3>Senior High School</h3>
-                    <p><strong>[School name]</strong></p>
-                    <p>[Strand / specialization]</p>
-                    <p class="card-note">[Start year] – [End year]</p>
-                </article>
-            </div>
-        </section>
-
-        <section id="experience" class="content-window section-space">
-            <div class="window-bar">
-                <h2 class="window-title">IT EXPERIENCE</h2>
-                <div class="window-controls" aria-hidden="true"><span></span><span></span><span></span></div>
-            </div>
-
-            <div class="experience-grid">
-                <article class="content-card experience-card">
-                    <h3>Programming</h3>
-                    <p>[Describe your experience with Java, Python, or other languages.]</p>
-                </article>
-                <article class="content-card experience-card">
-                    <h3>UI / UX Design</h3>
-                    <p>[Describe your experience creating layouts and workflows in Figma.]</p>
-                </article>
-                <article class="content-card experience-card">
-                    <h3>Databases</h3>
-                    <p>[Describe your experience with SQL and database concepts.]</p>
-                </article>
-                <article class="content-card experience-card">
-                    <span class="card-number">04</span>
-                    <h3>App Development</h3>
-                    <p>[Describe your experience with OutSystems or other tools.]</p>
-                </article>
-            </div>
-        </section>
-
-        <section id="life-gallery" class="content-window section-space">
-            <div class="window-bar">
-                <h2 class="window-title">POV: Life</h2>
-                <div class="window-controls"><span></span><span></span><span></span></div>
-            </div>
-
-            <p class="section-intro">A collection of moments, people, places, and little things worth keeping.</p>
-
-            <div class="life-gallery-grid">
-                <figure class="gallery-item">
-                    <button class="gallery-image" type="button">
-                        <img src="images/life/cinnamon.jpg" alt="Cinnamon">
-                    </button>
-                    <figcaption>[Add a caption for this photo]</figcaption>
-                </figure>
-                <figure class="gallery-item">
-                    <button class="gallery-image" type="button">
-                        <img src="images/life/cinnamon.jpg" alt="Cinnamon">
-                    </button>
-                    <figcaption>[Add a caption]</figcaption>
-                </figure>
-                <figure class="gallery-item">
-                    <button class="gallery-image" type="button">
-                        <img src="images/life/cinnamon.jpg" alt="Cinnamon">
-                    </button>
-                    <figcaption>[Add a caption]</figcaption>
-                </figure>
-                <figure class="gallery-item">
-                    <button class="gallery-image" type="button">
-                        <img src="images/life/cinnamon.jpg" alt="Cinnamon">
-                    </button>
-                    <figcaption>[Add a caption]</figcaption>
-                </figure>
-                <figure class="gallery-item gallery-wide">
-                    <button class="gallery-image" type="button">
-                        <img src="images/life/cinnamon.jpg" alt="Cinnamon">
-                    </button>
-                    <figcaption>[Add a caption]</figcaption>
-                </figure>
-            </div>
-        </section>
-
-        <section id="inspo-gallery" class="content-window section-space">
-            <div class="window-bar">
-                <h2 class="window-title">INSPO GALORE</h2>
-                <div class="window-controls"><span></span><span></span><span></span></div>
-            </div>
-
-            <p class="section-intro">Things that inspire me, interest me, and reflect my taste.</p>
-
-            <div class="inspo-category">
-
-                <h3 class="category-title">SHOWS / SERIES</h3>
-
-                <div class="inspo-row">
-
-                    <img src="images/inspiration/shows/show1.jpg"
-                         alt="Favorite show">
-
-                    <img src="images/inspiration/shows/show2.jpg"
-                         alt="Favorite series">
-
-                    <img src="images/inspiration/shows/show3.jpg"
-                         alt="Favorite series">
-                </div>
-
-            </div>
-
-            <div class="inspo-category">
-
-                <h3 class="category-title">MUSIC ARTISTS</h3>
-
-                <div class="inspo-row">
-
-                    <img src="images/inspiration/music/artist1.jpg"
-                         alt="Music artist">
-
-                    <img src="images/inspiration/music/artist2.jpg"
-                         alt="Music artist">
-
-                    <img src="images/inspiration/music/artist3.jpg"
-                         alt="Music artist">
-
-                </div>
-
-            </div>
-
-            <div class="inspo-category">
-
-                <h3 class="category-title">GAMES</h3>
-
-                <div class="inspo-row">
-
-                    <img src="images/inspiration/games/game1.jpg"
-                         alt="Favorite game">
-
-                    <img src="images/inspiration/games/game2.jpg"
-                         alt="Favorite game">
-
-                    <img src="images/inspiration/games/game3.jpg"
-                         alt="Favorite game">
-
-                </div>
-            </div>
-
-            <div class="inspo-category">
-                <h3 class="category-title">ART / AESTHETICS</h3>
-                <div class="inspo-row">
-                    <img src="images/inspiration/art/art1.jpg"
-                         alt="Art inspiration">
-                    <img src="images/inspiration/art/art2.jpg"
-                         alt="Art inspiration">
-                    <img src="images/inspiration/art/art3.jpg"
-                         alt="Art inspiration">
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <div class="image-viewer" id="imageViewer" aria-hidden="true">
-        <div class="image-viewer-panel" role="dialog" aria-modal="true" aria-label="Image preview">
-            <button class="image-viewer-close" id="closeViewer" type="button" aria-label="Close image preview">X</button>
-            <img id="viewerImage" src="" alt="">
-            <p id="viewerCaption"></p>
+            <button id="musicButton" type="button">
+              ▶ PLAY
+            </button>
+          </div>
         </div>
-    </div>
 
-    <audio id="backgroundMusic" loop>
-        <source src="audio/background-song.mp3" type="audio/mpeg">
-        Your browser does not support audio playback.
-    </audio>
+        <div class="profile-image-frame">
+          <img
+            src="images/profile/profile.jpg"
+            alt="My profile picture"
+          >
+        </div>
+      </div>
+    </section>
 
-    <button id="musicButton" type="button">
-        ▶ PLAY MUSIC
-    </button>
+    <section id="education">
+      <h2 class="section-heading">
+        Education / Achievements
+      </h2>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+      <p class="section-intro">
+        A little record of my academic journey and milestones.
+      </p>
 
-</body>
-</html>
+      <div class="info-card-container">
+        <div class="info-card">
+          <h3>Current Education</h3>
+
+          <p>
+            <strong>School:</strong> Your School Name
+          </p>
+
+          <p>
+            <strong>Program:</strong> BS Information Technology
+          </p>
+
+          <p>
+            <strong>Year:</strong> Your Current Year Level
+          </p>
+        </div>
+
+        <div class="info-card">
+          <h3>Previous Education</h3>
+
+          <p>
+            <strong>School:</strong> Your Previous School
+          </p>
+
+          <p>
+            <strong>Level:</strong> Senior High School
+          </p>
+
+          <p>
+            <strong>Strand:</strong> Your Previous Strand
+          </p>
+        </div>
+
+        <div class="info-card">
+          <h3>Achievements</h3>
+
+          <p>
+            Add your awards, certificates, recognitions,
+            or other accomplishments here.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2 class="section-heading">
+        IT Experience
+      </h2>
+
+      <p class="section-intro">
+        Things I've learned, created, and experimented with
+        throughout my journey in technology.
+      </p>
+
+      <div class="info-card-container">
+        <div class="info-card">
+          <h3>Programming</h3>
+
+          <p>
+            Add the programming languages and concepts
+            you have learned.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <h3>Web Development</h3>
+
+          <p>
+            Add your experience with HTML, CSS, JavaScript,
+            responsive design, and other web technologies.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <h3>Projects</h3>
+
+          <p>
+            Describe your school projects, applications,
+            websites, or other technical activities.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="life-gallery">
+      <h2 class="section-heading">
+        POV: Life
+      </h2>
+
+      <p class="section-intro">
+        Little moments, memories, and things from my everyday life.
+      </p>
+
+      <div class="life-gallery-grid">
+        <figure class="gallery-item">
+          <button class="gallery-image" type="button">
+            <img
+              src="images/life/cinnamon.jpg"
+              alt="Cinnamon"
+            >
+          </button>
+
+          <figcaption>
+            A little moment with Cinnamon.
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <button class="gallery-image" type="button">
+            <img
+              src="images/life/friends.jpg"
+              alt="Friends"
+            >
+          </button>
+
+          <figcaption>
+            Memories with friends.
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <button class="gallery-image" type="button">
+            <img
+              src="images/life/travel.jpg"
+              alt="Travel"
+            >
+          </button>
+
+          <figcaption>
+            Places I've been to.
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <button class="gallery-image" type="button">
+            <img
+              src="images/life/gaming.jpg"
+              alt="Gaming"
+            >
+          </button>
+
+          <figcaption>
+            A little gaming time.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="inspo-gallery">
+      <h2 class="section-heading">
+        Inspo Galore
+      </h2>
+
+      <p class="section-intro">
+        Things that inspire me, entertain me,
+        and influence my creative interests.
+      </p>
+
+      <div class="inspo-category">
+        <h3 class="category-title">Shows</h3>
+
+        <div class="inspo-row">
+          <img
+            src="images/inspiration/shows/show1.jpg"
+            alt="Favorite show 1"
+          >
+
+          <img
+            src="images/inspiration/shows/show
