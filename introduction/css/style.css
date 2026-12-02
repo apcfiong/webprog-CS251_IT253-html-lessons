@@ -283,3 +283,46 @@ section {
     font-size: 35px;
     cursor: pointer;
 }
+
+.section-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    width: 90%;
+    max-width: 1450px;
+    margin: 40px auto;
+    align-items: stretch;
+}
+
+.section-pair section {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    min-width: 0;
+}
+
+.background-section {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.about-bg {
+    background-image: url("../images/backgrounds/about-bg.jpg");
+}
+
+.education-bg {
+    background-image: url("../images/backgrounds/education-bg.jpg");
+}
+
+.experience-bg {
+    background-image: url("../images/backgrounds/experience-bg.jpg");
+}
+
+.life-bg {
+    background-image: url("../images/backgrounds/life-bg.jpg");
+}
+
+.inspo-bg {
+    background-image: url("../images/backgrounds/inspo-bg.jpg");
+}
