@@ -85,8 +85,40 @@
   .inspo-row img {
     height: 160px;
   }
-  
-  body {
-    background-color: red !important;
+
+/* TEMPORARY LAYOUT TEST */
+
+body {
+    background-color: #dfc900 !important;
+    font-family: Arial, sans-serif !important;
+}
+
+main {
+    width: 100%;
+}
+
+section {
+    width: 90%;
+    max-width: 1450px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: white;
+    border: 3px solid #010233;
+}
+
+.about-layout {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    gap: 30px;
+}
+
+.about-copy {
+    flex: 1;
+}
+
+.profile-image-frame {
+    flex: 0 0 30%;
+    max-width: 30%;
 }
 }
