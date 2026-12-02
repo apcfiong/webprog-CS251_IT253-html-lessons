@@ -85,6 +85,7 @@
   .inspo-row img {
     height: 160px;
   }
+}
 
 /* TEMPORARY LAYOUT TEST */
 
@@ -120,5 +121,4 @@ section {
 .profile-image-frame {
     flex: 0 0 30%;
     max-width: 30%;
-}
 }
