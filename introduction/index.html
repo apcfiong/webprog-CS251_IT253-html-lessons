@@ -13,6 +13,10 @@
 </head>
 
 <body>
+
+    <audio id="backgroundMusic" loop>
+        <source src="audio/background-song.mp3" type="audio/mpeg">
+    </audio>
     <script src="js/main.js"></script>
     <script src="js/gallery.js"></script>
     <nav class="navbar navbar-expand-lg site-nav sticky-top">
@@ -37,38 +41,50 @@
 
     <main class="page-shell">
 
-        <section id="home" class="content-window section-space">
-            <div class="window-bar">
-                <h1 class="window-title">ME</h1>
-                <div class="window-controls">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
+        <section id="home">
 
             <div class="about-layout">
                 <div class="about-copy">
-                    <h2>Hi there :0 I am _____ (I also go by Yona)</h2>
-                    <p>and I am an aspiring technologist slash artist :] I pour whatever my chaotic mind wants to express itself, and I guess that's how you can get to know more about me; in the manifestation of this website. I'm a sucker for cool and vibrant themes that pop, and I like to create designs that has that touch of fun to it, whether it's through the art or programs that I make.</p>
-                    <br>
+
+                    <h1>Hi there :0 I am ______ (I also go by Yona)</h1>
+
+                    <p>
+                        I am an aspiring technologist slash artist!
+                        I pour whatever my chaotic mind wants to express itself.
+                        I guess that's how you can get to know more about me;
+                        in the manifestation of this website.
+                        I'm a sucker for cool and vibrant themes that pop,
+                        and I like to create designs that have a touch of fun to it,
+                        whether through art or programs that I make.
+                    </p>
+
                     <p>Feel free to look around~</p>
 
-                    <div class="quick-info-grid">
-                        <div class="info-box">
-                            <span class="info-label">COURSE</span>
-                            <strong>BS Information Technology</strong>
-                        </div>
-                        <div class="info-box">
-                            <span class="info-label">CURRENT STATUS</span>
-                            <strong>Still alive</strong>
-                        </div>
+                    <p>
+                        COURSE: BS Information Technology
+                    </p>
+
+                    <div class="music-section">
+
+                        <h3 id="musicStatus">PLAY MUSIC</h3>
+
+                        <p id="musicDescription">
+                            Click the button below to listen to my chosen song!
+                        </p>
+
+                        <button id="musicButton" type="button">
+                            ▶ PLAY
+                        </button>
+
                     </div>
-                    <div class="profile-image-frame">
-                        <img src="images/profile/art.png" alt="Le me">
-                    </div>
+
                 </div>
 
+                <div class="profile-image-frame">
+                    <img
+                        src="images/profile/profile.jpg"
+                        alt="My profile picture"
+                    >
                 </div>
             </div>
         </section>

@@ -17,23 +17,16 @@
 
 @media screen and (max-width: 600px) {
 
-    /* Navigation */
-
-    .nav-links {
-        gap: 12px;
-    }
-
-    .nav-links a {
-        font-size: 12px;
-    }
-
     .about-layout {
         flex-direction: column;
+        align-items: stretch;
     }
 
     .profile-image-frame {
         order: -1;
-        flex-basis: auto;
+        flex: none;
+        max-width: 100%;
+        width: 100%;
     }
 
     .profile-image-frame img {
