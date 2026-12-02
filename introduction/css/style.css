@@ -1,97 +1,51 @@
-@media screen and (max-width: 900px) {
-  section {
-    width: 94%;
-    padding: 25px;
-  }
-
-  .life-gallery-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .inspo-row {
-    grid-template-columns: repeat(2, 1fr);
-  }
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
-@media screen and (max-width: 600px) {
-  .navbar {
-    padding: 12px;
-  }
-
-  .nav-links {
-    justify-content: center;
-    gap: 12px;
-  }
-
-  .nav-links a {
-    font-size: 12px;
-  }
-
-  section {
-    width: 95%;
-    padding: 20px;
-    margin: 25px auto;
-  }
-
-  .section-heading {
-    font-size: 24px;
-  }
-
-  .about-layout {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .profile-image-frame {
-    flex: none;
-    max-width: 100%;
-    width: 100%;
-  }
-
-  .profile-image-frame img {
-    height: 250px;
-  }
-
-  .about-details {
-    flex-direction: column;
-  }
-
-  .about-copy h1 {
-    font-size: 27px;
-  }
-
-  .info-card-container {
-    flex-direction: column;
-  }
-
-  .info-card {
-    flex: 1 1 auto;
-    width: 100%;
-  }
-
-  .life-gallery-grid {
-    grid-template-columns: 1fr;
-    padding: 5px;
-  }
-
-  .inspo-row {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .gallery-image img {
-    height: 250px;
-  }
-
-  .inspo-row img {
-    height: 160px;
-  }
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
 }
-
-/* TEMPORARY LAYOUT TEST */
 
 body {
-    background-color: #dfc900 !important;
-    font-family: Arial, sans-serif !important;
+    background-color: #dfc900;
+    color: #010233;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+}
+
+.navbar {
+    width: 100%;
+    padding: 15px 30px;
+    background-color: #010233;
+    border-bottom: 4px solid #ff66c4;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #dfc900;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #ff66c4;
 }
 
 main {
@@ -104,21 +58,223 @@ section {
     margin: 40px auto;
     padding: 35px;
     background-color: white;
+    color: #010233;
     border: 3px solid #010233;
+    border-radius: 15px;
+    box-shadow: 7px 7px 0 #a855f7;
 }
 
-.about-layout {
-    display: flex !important;
-    flex-direction: row !important;
-    align-items: center;
-    gap: 30px;
+.section-heading {
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    color: #010233;
+    font-size: 32px;
+    font-weight: bold;
+    border-bottom: 4px solid #ff66c4;
 }
 
-.about-copy {
-    flex: 1;
+.about-copy h1 {
+    margin-bottom: 15px;
+    color: #010233;
+    font-size: 36px;
+    line-height: 1.2;
+}
+
+.about-copy p {
+    margin-bottom: 20px;
+    font-size: 17px;
 }
 
 .profile-image-frame {
-    flex: 0 0 30%;
-    max-width: 30%;
+    background-color: white;
+    border: 3px solid #ff66c4;
+    border-radius: 15px;
+}
+
+.profile-image-frame img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.about-details {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.detail-card {
+    flex: 1;
+    padding: 20px;
+    background-color: #010233;
+    color: #dfc900;
+    border: 2px solid #ff66c4;
+    border-radius: 12px;
+}
+
+.detail-card h3 {
+    margin-bottom: 8px;
+    color: #ff66c4;
+    font-size: 19px;
+}
+
+.detail-card p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.info-card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.info-card {
+    flex: 1 1 250px;
+    min-width: 0;
+    padding: 25px;
+    background-color: #010233;
+    color: #dfc900;
+    border: 2px solid #ff66c4;
+    border-radius: 12px;
+}
+
+.info-card h3 {
+    margin-bottom: 10px;
+    color: #ff66c4;
+    font-size: 20px;
+}
+
+.info-card p {
+    font-size: 15px;
+}
+
+.life-gallery-grid {
+    margin-top: 20px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    background-color: #010233;
+    color: #dfc900;
+    border: 2px solid #ff66c4;
+    border-radius: 12px;
+}
+
+.gallery-image {
+    display: block;
+    width: 100%;
+    padding: 0;
+    overflow: hidden;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.gallery-image img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.gallery-item figcaption {
+    padding: 12px;
+    text-align: center;
+    font-size: 15px;
+}
+
+.inspo-category {
+    margin-top: 25px;
+    background-color: #010233;
+    color: #dfc900;
+    border: 2px solid #ff66c4;
+    border-radius: 12px;
+}
+
+.category-title {
+    margin-bottom: 15px;
+    color: #ff66c4;
+    font-size: 22px;
+}
+
+.inspo-row img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    border: 2px solid #a855f7;
+    border-radius: 8px;
+}
+
+.music-section {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #010233;
+    color: #dfc900;
+    border: 2px solid #ff66c4;
+    border-radius: 12px;
+}
+
+.music-section h3 {
+    margin-bottom: 8px;
+    color: #ff66c4;
+    font-size: 21px;
+}
+
+.music-section p {
+    margin-bottom: 15px;
+}
+
+#musicButton {
+    padding: 10px 20px;
+    background-color: #dfc900;
+    color: #010233;
+    border: 2px solid #ff66c4;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#musicButton:hover {
+    background-color: #ff66c4;
+    color: #010233;
+}
+
+#imageViewer {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 30px;
+    background-color: rgba(1, 2, 51, 0.95);
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#viewerImage {
+    max-width: 85%;
+    max-height: 75vh;
+    border: 3px solid #ff66c4;
+    border-radius: 12px;
+}
+
+#viewerCaption {
+    margin-top: 15px;
+    color: #dfc900;
+    text-align: center;
+    font-size: 17px;
+}
+
+#closeViewer {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: #dfc900;
+    background: none;
+    border: none;
+    font-size: 35px;
+    cursor: pointer;
 }
