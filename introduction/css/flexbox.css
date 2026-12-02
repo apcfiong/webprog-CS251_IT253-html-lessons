@@ -20,7 +20,8 @@
     min-width: 0;
     display: flex;
     overflow: hidden;
-    border: 3px solid #ff66c4;
+    background-color: #fffdf5;
+    border: 3px solid #111827;
     border-radius: 15px;
 }
 
