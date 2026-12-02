@@ -85,4 +85,8 @@
   .inspo-row img {
     height: 160px;
   }
+  
+  body {
+    background-color: red !important;
+}
 }
