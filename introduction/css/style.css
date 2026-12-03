@@ -74,7 +74,7 @@ section {
     color: #111827;
     font-size: 32px;
     font-weight: bold;
-    border-bottom: 4px solid #ff5c8a;
+    border-bottom: 4px solid #fffdf5;
 }
 
 .about-copy h1 {
@@ -116,10 +116,6 @@ section {
     margin-top: 30px;
 }
 
-<audio controls>
-    <source src="Crystal Castles - Magic Spells.mp3" type="audio/mpeg">
-</audio>
-
 .detail-card {
     min-width: 0;
     padding: 20px;
@@ -131,7 +127,7 @@ section {
 
 .detail-card h3 {
     margin-bottom: 8px;
-    color: #ff5c8a;
+    color: #fffdf5;
     font-size: 19px;
 }
 
@@ -159,7 +155,7 @@ section {
 
 .info-card h3 {
     margin-bottom: 10px;
-    color: #ff5c8a;
+    color: #fffdf5;
     font-size: 20px;
 }
 
@@ -236,7 +232,7 @@ section {
 
 .category-title {
     margin-bottom: 15px;
-    color: #ff5c8a;
+    color: #fffdf5;
     font-size: 22px;
 }
 
@@ -261,7 +257,7 @@ section {
 }
 
 #musicButton:hover {
-    background-color: #38bdf8;
+    background-color: #dfc900;
     color: #111827;
 }
 
@@ -339,7 +335,6 @@ section {
         url("../images/card.jpg");
 }
 
-/* Background images for Course and Play Music */
 .course-card,
 .music-section {
     background-image:
