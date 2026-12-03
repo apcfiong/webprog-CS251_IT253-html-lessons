@@ -310,7 +310,7 @@ section {
 }
 
 #musicButton:hover {
-    background-color: #f9cf00;
+    background-color: #ff5c8a;
     color: #111827;
 }
 
@@ -354,7 +354,7 @@ section {
 }
 
 #closeViewer:hover {
-    color: #38bdf8;
+    color: #ff5c8a;
 }
 
 #education .info-card ul {
