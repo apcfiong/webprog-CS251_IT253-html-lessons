@@ -173,6 +173,23 @@ section {
     color: #fffdf5;
 }
 
+.detail-card ul {
+    padding-left: 20px;
+    margin-top: 8px;
+    color: #fffdf5;
+}
+
+.detail-card li {
+    padding-left: 3px;
+    margin-bottom: 5px;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.detail-card li:last-child {
+    margin-bottom: 0;
+}
+
 .info-card-container {
     display: flex;
     flex-wrap: wrap;
