@@ -1,31 +1,40 @@
-const music = document.getElementById("backgroundMusic");
-const musicButton = document.getElementById("musicButton");
-const musicStatus = document.getElementById("musicStatus");
-const musicDescription = document.getElementById("musicDescription");
+document.addEventListener("DOMContentLoaded", function () {
 
-musicButton.addEventListener("click", function () {
+    const music = document.getElementById("backgroundMusic");
+    const musicButton = document.getElementById("musicButton");
+    const musicStatus = document.getElementById("musicStatus");
+    const musicDescription = document.getElementById("musicDescription");
 
-    if (music.paused) {
-        music.play()
-            .then(function () {
-                musicButton.textContent = "❚❚ PAUSE";
-                musicStatus.textContent =
-                    "NOW PLAYING - Magic Spells by Crystal Castles";
-                musicDescription.textContent = "Enjoy the music! ⋆｡°✩";
-            })
-            .catch(function (error) {
-                console.error("Audio playback failed:", error);
-
-                musicStatus.textContent = "UNABLE TO PLAY MUSIC";
-                musicDescription.textContent =
-                    "Check the audio file or browser console.";
-            });
-
-    } else {
-        music.pause();
-
-        musicButton.textContent = "▶ PLAY";
-        musicStatus.textContent = "PLAY MUSIC";
-        musicDescription.textContent = "Click the button for vibes ⋆｡°✩";
+    // Check if the required elements exist
+    if (!music || !musicButton || !musicStatus || !musicDescription) {
+        console.error("Music elements could not be found.");
+        return;
     }
+
+    musicButton.addEventListener("click", function () {
+
+        console.log("Music button clicked!");
+
+        if (music.paused) {
+            music.play()
+                .then(function () {
+                    musicButton.textContent = "❚❚ PAUSE";
+                    musicStatus.textContent =
+                        "NOW PLAYING - Magic Spells by Crystal Castles";
+                    musicDescription.textContent = "Enjoy the music! ⋆｡°✩";
+                })
+                .catch(function (error) {
+                    console.error("Playback failed:", error);
+                });
+
+        } else {
+            music.pause();
+
+            musicButton.textContent = "▶ PLAY";
+            musicStatus.textContent = "PLAY MUSIC";
+            musicDescription.textContent =
+                "Click the button for vibes ⋆｡°✩";
+        }
+    });
+
 });
