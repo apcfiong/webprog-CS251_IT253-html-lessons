@@ -72,7 +72,7 @@ section {
 .section-heading {
     position: relative;
     margin-bottom: 25px;
-    padding-bottom: 20px;
+    padding-bottom: 25px;
     color: #111827;
     font-size: 32px;
     font-weight: bold;
@@ -85,12 +85,12 @@ section {
     left: 0;
     bottom: 0;
     width: 100%;
-    height: 18px;
+    height: 22px;
 
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='18' viewBox='0 0 24 18'%3E%3Cpath d='M2 9 H17 M11 3 L17 9 L11 15' fill='none' stroke='%23111827' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='22' viewBox='0 0 60 22'%3E%3Cpath d='M0 3 C15 3 15 19 30 19 C45 19 45 3 60 3' fill='none' stroke='%23111827' stroke-width='3'/%3E%3C/svg%3E");
 
     background-repeat: repeat-x;
-    background-size: 24px 18px;
+    background-size: 60px 22px;
 }
 
 .about-layout {
@@ -121,11 +121,12 @@ section {
 
 .about-copy p {
     margin-bottom: 5px;
-    font-size: 17px;
+    font-size: 19px;
+    line-height: 1.6;
 }
 
 .highlight-text {
-    color: #350491;
+    color: #b00b69;
     font-weight: bold;
 }
 
