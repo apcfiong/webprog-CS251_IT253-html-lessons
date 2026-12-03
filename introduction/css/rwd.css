@@ -133,6 +133,12 @@
         width: 100%;
     }
 
+    .hero-banner {
+        width: 88%;
+        height: 120px;
+        margin: 25px auto 30px;
+    }
+
 }
 
 
