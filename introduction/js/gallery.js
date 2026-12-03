@@ -27,6 +27,7 @@ imageButtons.forEach(function (button) {
             : "";
 
         imageViewer.classList.add("active");
+        document.querySelector(".navbar").style.display = "none";
 
     });
 
@@ -36,6 +37,7 @@ if (closeViewer) {
 
     closeViewer.addEventListener("click", function () {
         imageViewer.classList.remove("active");
+        document.querySelector(".navbar").style.display = "block";
     });
 
 }
@@ -46,6 +48,7 @@ if (imageViewer) {
 
         if (event.target === imageViewer) {
             imageViewer.classList.remove("active");
+            document.querySelector(".navbar").style.display = "block";
         }
 
     });
@@ -56,6 +59,7 @@ document.addEventListener("keydown", function (event) {
 
     if (event.key === "Escape" && imageViewer) {
         imageViewer.classList.remove("active");
+        document.querySelector(".navbar").style.display = "block";
     }
 
 });

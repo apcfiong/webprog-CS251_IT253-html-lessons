@@ -32,11 +32,10 @@ img {
     border-bottom: 4px solid #111827;
 }
 
-/* Floating hamburger button */
 .navbar {
     position: fixed;
     top: 20px;
-    right: 20px;
+    right: 8px;
     z-index: 2000;
     width: auto;
     padding: 0;
@@ -363,7 +362,7 @@ section {
 }
 
 #musicButton:hover {
-    background-color: #ff5c8a;
+    background-color: #b2aaff;
     color: #111827;
 }
 
@@ -384,13 +383,12 @@ section {
 #viewerImage {
     max-width: 85%;
     max-height: 75vh;
-    border: 3px solid #38bdf8;
     border-radius: 12px;
 }
 
 #viewerCaption {
     margin-top: 15px;
-    color: #f9cf00;
+    color: #fffdf5;
     text-align: center;
     font-size: 17px;
 }
