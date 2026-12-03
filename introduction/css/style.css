@@ -12,8 +12,12 @@ html {
 body {
     background-color: #dfc900;
     color: #111827;
-    font-family: Arial, sans-serif;
+    font-family: 'Nunito Sans', sans-serif;
     line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Grandstander', cursive;
 }
 
 img {
@@ -345,6 +349,14 @@ section {
     background-image: url("../images/card.jpg");
 }
 
+.course-card {
+    background-image: url("../images/card.jpg");
+}
+
+.music-section {
+    background-image: url("../images/card.jpg");
+}
+
 .info-card {
     background-size: cover;
     background-position: center;
@@ -360,4 +372,13 @@ section {
     inset: 0;
     z-index: -1;
     background-color: rgba(17, 24, 39, 0.75);
+}
+
+.detail-card {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
 }
