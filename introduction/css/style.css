@@ -69,12 +69,25 @@ section {
 }
 
 .section-heading {
+    position: relative;
     margin-bottom: 25px;
-    padding-bottom: 10px;
+    padding-bottom: 25px;
     color: #111827;
     font-size: 32px;
     font-weight: bold;
-    border-bottom: 4px solid #f9cf00;
+    border-bottom: none;
+}
+
+.section-heading::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 26px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='26' viewBox='0 0 80 26'%3E%3Cpath d='M0 20 L20 3 L40 23 L60 3 L80 20' fill='none' stroke='%23111827' stroke-width='8'/%3E%3C/svg%3E");
+    background-repeat: repeat-x;
+    background-size: 80px 26px;
 }
 
 .about-layout {
@@ -85,6 +98,9 @@ section {
 
 .about-copy {
     flex: 1;
+    font-size: 32px;
+    line-height: 1.3;
+    margin-bottom: 15px;
 }
 
 .about-copy h1 {
@@ -145,6 +161,7 @@ section {
 .detail-card p {
     margin: 0 0 15px;
     font-size: 16px;
+    color: #fffdf5;
 }
 
 .info-card-container {
@@ -209,18 +226,13 @@ section {
     border: 2px solid #111827;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 0;
 }
 
-.gallery-image {
-    display: block;
-    width: 100%;
-    padding: 0;
-    overflow: hidden;
-    background: none;
-    border: none;
-    cursor: pointer;
-    margin-bottom: 0;
+.gallery-item figcaption {
+    padding: 5px 10px 10px;
+    text-align: center;
+    font-size: 15px;
 }
 
 .gallery-image img {
