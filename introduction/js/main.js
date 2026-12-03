@@ -3,39 +3,17 @@ const musicButton = document.getElementById("musicButton");
 const musicStatus = document.getElementById("musicStatus");
 const musicDescription = document.getElementById("musicDescription");
 
-const songTitle = "Song Title";
+musicButton.addEventListener("click", function () {
+    if (music.paused) {
+        music.play();
 
-if (music && musicButton && musicStatus && musicDescription) {
+        musicButton.textContent = "❚❚ PAUSE";
+        musicStatus.textContent = "NOW PLAYING - Magic Spells by Crystal Castles";
+    } else {
+        music.pause();
 
-    musicButton.addEventListener("click", function () {
-
-        if (music.paused) {
-
-            music.play()
-                .then(function () {
-
-                    musicStatus.textContent = "NOW PLAYING:";
-                    musicDescription.textContent = songTitle;
-
-                    musicButton.textContent = "Ⅱ PAUSE";
-
-                })
-                .catch(function (error) {
-
-                    console.log("Unable to play music:", error);
-
-                });
-
-        } else {
-
-            music.pause();
-
-            musicStatus.textContent = "MUSIC PAUSED";
-            musicDescription.textContent =
-                "Click play whenever you want to listen again.";
-
-            musicButton.textContent = "▶ PLAY";
-
-        }
-
-    });
+        musicButton.textContent = "▶ PLAY";
+        musicStatus.textContent = "PLAY MUSIC";
+        musicDescription.textContent = "Click the button for vibes ⋆｡°✩";
+    }
+});
