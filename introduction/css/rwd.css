@@ -108,7 +108,8 @@
 }
 
 @media (max-width: 768px) {
-    .section-pair {
+    #experience .info-card-container {
         grid-template-columns: 1fr;
+        grid-template-rows: auto;
     }
 }
