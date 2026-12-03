@@ -61,7 +61,7 @@ section {
     max-width: 1450px;
     margin: 40px auto;
     padding: 35px;
-    background-color: #fffdf5;
+    background-color: #f9cf00;
     color: #111827;
     border: 3px solid #111827;
     border-radius: 15px;
@@ -350,11 +350,8 @@ section {
         url("../images/card.jpg");
 }
 
-.achievements-card h3 {
-    color: #f9cf00;
-}
-
-.achievements-card p {
+.achievements-card p,
+.achievements-card li {
     color: #fffdf5;
 }
 
