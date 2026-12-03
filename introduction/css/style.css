@@ -116,6 +116,10 @@ section {
     margin-top: 30px;
 }
 
+<audio controls>
+    <source src="Crystal Castles - Magic Spells.mp3" type="audio/mpeg">
+</audio>
+
 .detail-card {
     min-width: 0;
     padding: 20px;
