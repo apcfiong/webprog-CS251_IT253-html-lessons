@@ -320,65 +320,37 @@ section {
     margin-bottom: 0;
 }
 
-
-.college-card {
-    background-image: url("../images/card.jpg");
-}
-
-.shs-card {
-    background-image: url("../images/card.jpg");
-}
-
-.achievements-card {
-    background-image: url("../images/card.jpg");
-}
-
-.programming-card {
-    background-image: url("../images/card.jpg");
-}
-
-.uiux-card {
-    background-image: url("../images/card.jpg");
-}
-
-.database-card {
-    background-image: url("../images/card.jpg");
-}
-
+.college-card,
+.shs-card,
+.achievements-card,
+.programming-card,
+.uiux-card,
+.database-card,
 .appdev-card {
-    background-image: url("../images/card.jpg");
+    background-image:
+        linear-gradient(
+            rgba(17, 24, 39, 0.65),
+            rgba(17, 24, 39, 0.65)
+        ),
+        url("../images/card.jpg");
 }
 
-.course-card {
-    background-image: url("../images/card.jpg");
-}
-
+/* Background images for Course and Play Music */
+.course-card,
 .music-section {
-    background-image: url("../images/card.jpg");
+    background-image:
+        linear-gradient(
+            rgba(17, 24, 39, 0.60),
+            rgba(17, 24, 39, 0.60)
+        ),
+        url("../images/card.jpg");
 }
 
-.info-card {
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-}
-
-.info-card::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background-color: rgba(17, 24, 39, 0.75);
-}
-
+.info-card,
 .detail-card {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     position: relative;
-    isolation: isolate;
     overflow: hidden;
 }
