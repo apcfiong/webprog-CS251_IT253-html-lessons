@@ -108,55 +108,29 @@
 }
 
 @media (max-width: 768px) {
-    #experience .info-card-container {
-        grid-template-columns: 1fr;
-        grid-template-rows: auto;
-        flex: initial;
-    }
-
-    section {
-        width: 88%;
-        margin: 30px auto;
-        padding: 24px;
-    }
-
     .section-pair {
         display: flex;
         flex-direction: column;
-<<<<<<< HEAD
+
         width: 90%;
         max-width: 1450px;
-        margin: 40px auto;
+
+        margin-left: auto !important;
+        margin-right: auto !important;
+
         padding: 0;
         gap: 40px;
+
+        position: relative;
+        left: auto;
+        transform: none;
         box-sizing: border-box;
-=======
-        width: 100%;
-        max-width: 100%;
-        margin: 40px 0;
-        padding: 0;
-        gap: 40px;
-        box-sizing: border-box;
->>>>>>> ddba950328be084f45a8a480422edb8db6004e71
     }
 
-<<<<<<< HEAD
-    .section-pair > section {
-=======
     .section-pair > section {
         width: 100%;
         max-width: 100%;
         margin: 0;
-        box-sizing: border-box;
-    }
-
-    .info-card-container {
->>>>>>> ddba950328be084f45a8a480422edb8db6004e71
-        width: 100%;
-        max-width: 100%;
-        margin: 0;
-        padding: 35px;
         box-sizing: border-box;
     }
 }
-
