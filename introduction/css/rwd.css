@@ -106,3 +106,9 @@
     }
 
 }
+
+@media (max-width: 768px) {
+    .section-pair {
+        grid-template-columns: 1fr;
+    }
+}
