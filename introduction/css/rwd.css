@@ -111,5 +111,6 @@
     #experience .info-card-container {
         grid-template-columns: 1fr;
         grid-template-rows: auto;
+        flex: initial;
     }
 }
