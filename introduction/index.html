@@ -16,15 +16,23 @@
   <script src="js/main.js" defer></script>
   <script src="js/gallery.js" defer></script>
   
-  <header class="navbar">
-    <nav>
-      <ul class="nav-links">
-        <li><a href="#home">Me! Me! Me!</a></li>
-        <li><a href="#life-gallery">POV: Life</a></li>
-        <!--<li><a href="#inspo-gallery">Inspo Galore</a></li>-->
-      </ul>
+<header class="navbar">
+    <button id="menuToggle" class="menu-toggle"
+            type="button" aria-label="Open navigation"
+            aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav id="mainNavigation" class="navigation-menu">
+        <ul class="nav-links">
+            <li><a href="#home">Me! Me! Me!</a></li>
+            <li><a href="#life-gallery">POV: Life</a></li>
+            <!--<li><a href="#inspo-gallery">Inspo Galore</a></li>-->
+        </ul>
     </nav>
-  </header>
+</header>
 
   <main>
     <section id="home" class="background-section about-bg">

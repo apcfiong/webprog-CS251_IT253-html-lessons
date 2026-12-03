@@ -36,4 +36,33 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     });
 
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNavigation = document.getElementById("mainNavigation");
+
+    if (menuToggle && mainNavigation) {
+
+        menuToggle.addEventListener("click", function () {
+
+            mainNavigation.classList.toggle("active");
+
+            const isOpen = mainNavigation.classList.contains("active");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation" : "Open navigation"
+            );
+        });
+
+        // Close menu after selecting a section
+        const navLinks = mainNavigation.querySelectorAll("a");
+
+        navLinks.forEach(function (link) {
+            link.addEventListener("click", function () {
+                mainNavigation.classList.remove("active");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Open navigation");
+            });
+        });
+    }
 });

@@ -32,12 +32,63 @@ img {
     border-bottom: 4px solid #111827;
 }
 
+/* Floating hamburger button */
+.navbar {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 2000;
+    width: auto;
+    padding: 0;
+    background: transparent;
+    border: none;
+}
+
+.menu-toggle {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+
+    background-color: #111827;
+    border: 2px solid #f9cf00;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    width: 23px;
+    height: 3px;
+    background-color: #f9cf00;
+    border-radius: 5px;
+}
+
+/* Dropdown navigation */
+.navigation-menu {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    min-width: 170px;
+    padding: 15px;
+
+    background-color: #111827;
+    border: 2px solid #f9cf00;
+    border-radius: 10px;
+}
+
+.navigation-menu.active {
+    display: block;
+}
+
 .nav-links {
     display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 25px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
     list-style: none;
 }
 
@@ -45,8 +96,6 @@ img {
     color: #f9cf00;
     text-decoration: none;
     font-weight: bold;
-    font-size: 15px;
-    transition: color 0.2s ease;
 }
 
 .nav-links a:hover {
@@ -247,18 +296,20 @@ section {
 
 .gallery-item {
     overflow: hidden;
-    background-color: #111827;
-    color: #f9cf00;
-    border: 2px solid #111827;
+    background: transparent;
+    color: #111827;
+    border: none;
     display: flex;
     flex-direction: column;
     gap: 0;
 }
 
 .gallery-item figcaption {
-    padding: 5px 10px 10px;
+    padding: 8px 5px;
+    background: transparent;
+    color: #111827;
     text-align: center;
-    font-size: 17px;
+    font-size: 16px;
 }
 
 .gallery-image img {
@@ -273,6 +324,9 @@ section {
     font-size: 15px;
 }
 
+#imageViewer.active {
+    display: flex;
+}
 
 .inspo-category {
     margin-top: 25px;
