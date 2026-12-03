@@ -91,7 +91,7 @@ section {
 }
 
 .about-copy p {
-    margin-bottom: 20px;
+    margin-bottom: 5px;
     font-size: 17px;
 }
 
@@ -161,6 +161,7 @@ section {
 
 .info-card p {
     font-size: 15px;
+    color: #fffdf5;
 }
 
 #education > p {

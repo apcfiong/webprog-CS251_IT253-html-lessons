@@ -5,7 +5,6 @@ document.addEventListener("DOMContentLoaded", function () {
     const musicStatus = document.getElementById("musicStatus");
     const musicDescription = document.getElementById("musicDescription");
 
-    // Check if the required elements exist
     if (!music || !musicButton || !musicStatus || !musicDescription) {
         console.error("Music elements could not be found.");
         return;
@@ -20,8 +19,8 @@ document.addEventListener("DOMContentLoaded", function () {
                 .then(function () {
                     musicButton.textContent = "❚❚ PAUSE";
                     musicStatus.textContent =
-                        "NOW PLAYING - Magic Spells by Crystal Castles";
-                    musicDescription.textContent = "Enjoy the music! ⋆｡°✩";
+                        "PLAYING - Magic Spells by Crystal Castles";
+                    musicDescription.textContent = "Didn't know you were chill like that";
                 })
                 .catch(function (error) {
                     console.error("Playback failed:", error);
