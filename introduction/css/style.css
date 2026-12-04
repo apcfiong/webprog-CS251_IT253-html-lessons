@@ -92,7 +92,7 @@ img {
     border-radius: 15px;
     overflow: hidden;
 
-    box-shadow: 8px 8px 0 #4422b6;
+    box-shadow: 8px 8px 0 #1e1e3a;
     background-color: #111827;
 
     position: relative;
@@ -145,7 +145,7 @@ section {
     color: #111827;
     border: 3px solid #111827;
     border-radius: 15px;
-    box-shadow: 12px 12px 0 #4422b6;
+    box-shadow: 12px 12px 0 #211f3a;
 }
 
 .section-heading {
