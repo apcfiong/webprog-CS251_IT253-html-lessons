@@ -1,3 +1,4 @@
+/* Main page styles */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -25,6 +26,9 @@ img {
     max-width: 100%;
 }
 
+
+/* Navigation menu */
+
 .navbar {
     width: 100%;
     padding: 15px 30px;
@@ -51,7 +55,6 @@ img {
     justify-content: center;
     align-items: center;
     gap: 6px;
-
     background-color: #111827;
     border: 2px solid #f9cf00;
     border-radius: 10px;
@@ -72,7 +75,6 @@ img {
     right: 0;
     min-width: 170px;
     padding: 10px;
-
     background-color: #111827;
     border: 2px solid #f9cf00;
     border-radius: 10px;
@@ -80,38 +82,6 @@ img {
 
 .navigation-menu.active {
     display: block;
-}
-
-.hero-banner {
-    width: 90%;
-    max-width: 1450px;
-    height: 125px;
-    margin: 30px auto 40px;
-
-    border: 3px solid #111827;
-    border-radius: 15px;
-    overflow: hidden;
-
-    box-shadow: 8px 8px 0 #1e1e3a;
-    background-color: #111827;
-
-    position: relative;
-}
-
-.hero-banner img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-}
-
-.hero-banner::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-color: rgba(17, 24, 39, 0.35);
-    pointer-events: none;
 }
 
 .nav-links {
@@ -132,6 +102,9 @@ img {
     color: #ff5c8a;
 }
 
+
+/* Main content layout */
+
 main {
     width: 100%;
 }
@@ -147,6 +120,41 @@ section {
     border-radius: 15px;
     box-shadow: 12px 12px 0 #211f3a;
 }
+
+
+/* Banner */
+
+.hero-banner {
+    width: 90%;
+    max-width: 1450px;
+    height: 125px;
+    margin: 30px auto 40px;
+    border: 3px solid #111827;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 8px 8px 0 #1e1e3a;
+    background-color: #111827;
+    position: relative;
+}
+
+.hero-banner img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-banner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(17, 24, 39, 0.35);
+    pointer-events: none;
+}
+
+
+/* Section headings and borders */
 
 .section-heading {
     position: relative;
@@ -165,12 +173,13 @@ section {
     bottom: 0;
     width: 100%;
     height: 22px;
-
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='22' viewBox='0 0 60 22'%3E%3Cpath d='M0 3 C15 3 15 19 30 19 C45 19 45 3 60 3' fill='none' stroke='%23111827' stroke-width='3'/%3E%3C/svg%3E");
-
     background-repeat: repeat-x;
     background-size: 60px 22px;
 }
+
+
+/* About me */
 
 .about-layout {
     display: flex;
@@ -208,6 +217,9 @@ section {
     color: #4422b6;
 }
 
+
+/* Profile picture */
+
 .profile-image-frame {
     background-color: #fffdf5;
     border: 3px solid #372f24;
@@ -222,6 +234,9 @@ section {
     height: 100%;
     object-fit: cover;
 }
+
+
+/* About me detail cards */
 
 .about-details {
     display: grid;
@@ -268,6 +283,9 @@ section {
     margin-bottom: 0;
 }
 
+
+/* Education and experience cards */
+
 .info-card-container {
     display: flex;
     flex-wrap: wrap;
@@ -296,6 +314,9 @@ section {
     color: #fffdf5;
 }
 
+
+/* Education */
+
 #education > p {
     margin-bottom: 8px;
 }
@@ -318,6 +339,24 @@ section {
     width: 100%;
 }
 
+#education .info-card ul {
+    padding-left: 20px;
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+#education .info-card li {
+    padding-left: 3px;
+    margin-bottom: 6px;
+    line-height: 1.5;
+}
+
+#education .info-card li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* Life gallery */
 
 .life-gallery-grid {
     margin-top: 20px;
@@ -333,6 +372,12 @@ section {
     gap: 0;
 }
 
+.gallery-image img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
 .gallery-item figcaption {
     padding: 8px 5px;
     background: transparent;
@@ -341,61 +386,8 @@ section {
     font-size: 16px;
 }
 
-.gallery-image img {
-    display: block;
-    width: 100%;
-    object-fit: cover;
-}
 
-.gallery-item figcaption {
-    padding: 10px;
-    text-align: center;
-    font-size: 15px;
-}
-
-#imageViewer.active {
-    display: flex;
-}
-
-.inspo-category {
-    margin-top: 25px;
-    padding: 20px;
-    background-color: #372f24;
-    color: #f9cf00;
-    border: 2px solid #372f24;
-    border-radius: 12px;
-}
-
-.category-title {
-    margin-bottom: 15px;
-    color: #fffdf5;
-    font-size: 22px;
-}
-
-.inspo-row img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    border: 2px solid #f9cf00;
-}
-
-#musicButton {
-    padding: 10px 20px;
-    background-color: #f9cf00;
-    color: #372f24;
-    border: 2px solid #372f24;
-    border-radius: 8px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.2s ease,
-                color 0.2s ease;
-}
-
-#musicButton:hover {
-    background-color: #372f24;
-    color: #f9cf00;
-}
+/* Image viewer */
 
 #imageViewer {
     display: none;
@@ -409,6 +401,10 @@ section {
     justify-content: center;
     align-items: center;
     flex-direction: column;
+}
+
+#imageViewer.active {
+    display: flex;
 }
 
 #viewerImage {
@@ -439,21 +435,54 @@ section {
     color: #ff5c8a;
 }
 
-#education .info-card ul {
-    padding-left: 20px;
-    margin-top: 12px;
-    margin-bottom: 0;
+
+/* Inspo gallery */
+
+.inspo-category {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #372f24;
+    color: #f9cf00;
+    border: 2px solid #372f24;
+    border-radius: 12px;
 }
 
-#education .info-card li {
-    padding-left: 3px;
-    margin-bottom: 6px;
-    line-height: 1.5;
+.category-title {
+    margin-bottom: 15px;
+    color: #fffdf5;
+    font-size: 22px;
 }
 
-#education .info-card li:last-child {
-    margin-bottom: 0;
+.inspo-row img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border: 2px solid #f9cf00;
 }
+
+
+/* Music button */
+
+#musicButton {
+    padding: 10px 20px;
+    background-color: #f9cf00;
+    color: #372f24;
+    border: 2px solid #372f24;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                color 0.2s ease;
+}
+
+#musicButton:hover {
+    background-color: #372f24;
+    color: #f9cf00;
+}
+
+
+/* Card backgrounds and overlays */
 
 .college-card,
 .shs-card,
@@ -494,11 +523,13 @@ section {
     overflow: hidden;
 }
 
+
+/* Education and experience section */
+
 .section-pair {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
-
     width: 90%;
     max-width: 1450px;
     margin: 40px auto;
@@ -510,6 +541,9 @@ section {
     margin: 0;
 }
 
+
+/* IT experience */
+
 #experience {
     display: flex;
     flex-direction: column;
@@ -520,7 +554,6 @@ section {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-rows: repeat(2, minmax(0, 1fr));
     gap: 20px;
-
     flex: 1;
     min-height: 0;
     margin-top: 20px;
