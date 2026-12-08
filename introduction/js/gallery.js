@@ -1,3 +1,4 @@
+/* Gallery image elements */
 const imageButtons = document.querySelectorAll(".gallery-image");
 
 const imageViewer = document.getElementById("imageViewer");
@@ -5,6 +6,8 @@ const viewerImage = document.getElementById("viewerImage");
 const viewerCaption = document.getElementById("viewerCaption");
 const closeViewer = document.getElementById("closeViewer");
 
+
+/* Open image viewer when a gallery image is clicked */
 imageButtons.forEach(function (button) {
 
     button.addEventListener("click", function () {
@@ -33,6 +36,9 @@ imageButtons.forEach(function (button) {
 
 });
 
+
+/* Close image viewer using the close button */
+
 if (closeViewer) {
 
     closeViewer.addEventListener("click", function () {
@@ -41,25 +47,3 @@ if (closeViewer) {
     });
 
 }
-
-if (imageViewer) {
-
-    imageViewer.addEventListener("click", function (event) {
-
-        if (event.target === imageViewer) {
-            imageViewer.classList.remove("active");
-            document.querySelector(".navbar").style.display = "block";
-        }
-
-    });
-
-}
-
-document.addEventListener("keydown", function (event) {
-
-    if (event.key === "Escape" && imageViewer) {
-        imageViewer.classList.remove("active");
-        document.querySelector(".navbar").style.display = "block";
-    }
-
-});

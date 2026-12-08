@@ -1,9 +1,14 @@
 document.addEventListener("DOMContentLoaded", function () {
 
+    /* Music player elements */
+
     const music = document.getElementById("backgroundMusic");
     const musicButton = document.getElementById("musicButton");
     const musicStatus = document.getElementById("musicStatus");
     const musicDescription = document.getElementById("musicDescription");
+
+
+    /* Functionality */
 
     if (!music || !musicButton || !musicStatus || !musicDescription) {
         console.error("Music elements could not be found.");
@@ -36,8 +41,14 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     });
 
+
+    /* Hamburger navigation elements */
+
     const menuToggle = document.getElementById("menuToggle");
     const mainNavigation = document.getElementById("mainNavigation");
+
+
+    /* Hamburger navigation functionality */
 
     if (menuToggle && mainNavigation) {
 
@@ -54,7 +65,9 @@ document.addEventListener("DOMContentLoaded", function () {
             );
         });
 
-        // Close menu after selecting a section
+
+        /* Close menu after selecting a section */
+
         const navLinks = mainNavigation.querySelectorAll("a");
 
         navLinks.forEach(function (link) {
@@ -65,4 +78,5 @@ document.addEventListener("DOMContentLoaded", function () {
             });
         });
     }
+
 });
