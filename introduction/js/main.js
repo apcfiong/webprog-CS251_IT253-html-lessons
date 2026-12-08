@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 .then(function () {
                     musicButton.textContent = "❚❚ PAUSE";
                     musicStatus.textContent =
-                        "PLAYING - Magic Spells by Crystal Castles";
+                        "PLAYING - In the Hall of the Mountain King";
                     musicDescription.textContent = "Didn't know you were chill like that";
                 })
                 .catch(function (error) {
@@ -37,7 +37,7 @@ document.addEventListener("DOMContentLoaded", function () {
             musicButton.textContent = "▶ PLAY";
             musicStatus.textContent = "PLAY MUSIC";
             musicDescription.textContent =
-                "Click the button for vibes ⋆｡°✩";
+                "Click to summon renesans";
         }
     });
 

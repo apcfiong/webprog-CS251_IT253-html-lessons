@@ -11,7 +11,7 @@ html {
 }
 
 body {
-    background-color: #f9cf00;
+    background-color: #ff9900;
     color: #372f24;
     font-family: 'Nunito Sans', sans-serif;
     font-size: 18px;
@@ -57,14 +57,14 @@ img {
     gap: 6px;
     background-color: #111827;
     border: 2px solid #f9cf00;
-    border-radius: 10px;
+    border-radius: 20px;
     cursor: pointer;
 }
 
 .menu-toggle span {
     width: 23px;
     height: 3px;
-    background-color: #f9cf00;
+    background-color: #ffa600;
     border-radius: 5px;
 }
 
