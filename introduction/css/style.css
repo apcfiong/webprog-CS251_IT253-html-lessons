@@ -533,7 +533,6 @@ section {
     min-width: 0;
 }
 
-
 .hobby-card {
     min-width: 0;
     padding: 12px;
@@ -547,10 +546,6 @@ section {
     box-shadow: 6px 6px 0 #211f3a;
 
     transition: transform 0.2s ease;
-}
-
-.hobby-card:hover {
-    transform: translateY(-5px);
 }
 
 .hobby-image {
