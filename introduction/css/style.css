@@ -536,12 +536,16 @@ section {
 
 .hobby-card {
     min-width: 0;
-    padding: 20px;
+    padding: 12px;
+
     background-color: #111827;
     color: #f9cf00;
+
     border: 3px solid #111827;
     border-radius: 12px;
+
     box-shadow: 6px 6px 0 #211f3a;
+
     transition: transform 0.2s ease;
 }
 
@@ -549,15 +553,22 @@ section {
     transform: translateY(-5px);
 }
 
-.hobby-card figcaption {
-    color: #f9cf00;
-    font-family: 'Grandstander', cursive;
-    font-size: 18px;
-    font-weight: bold;
-    text-align: center;
+.hobby-image {
+    width: 100%;
+    height: 100px;
 }
 
 .hobby-image img {
+    width: 100%;
+    height: 100%;
     object-fit: contain;
     image-rendering: pixelated;
+}
+
+.hobby-card figcaption {
+    color: #f9cf00;
+    font-family: 'Grandstander', cursive;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
 }
