@@ -13,15 +13,15 @@ const app = Vue.createApp({
                 },
                 {
                     name: "Streaming music and shows",
-                    image: "https://static.vecteezy.com/system/resources/thumbnails/034/953/742/small_2x/pixel-art-headphones-on-pink-background-free-vector.jpg"
+                    image: "https://static.vecteezy.com/system/resources/thumbnails/012/132/384/small/pixel-art-headphone-earphone-red-headset-icon-for-8bit-game-on-white-background-vector.jpg"
                 },
                 {
-                    name: "Travelling alone or with friends",
+                    name: "Travelling alone or w/ friends",
                     image: "https://thumbs.dreamstime.com/b/backpack-school-bag-pixel-art-front-pocket-straps-rendered-chunky-bit-blocks-symbol-education-travel-gear-back-to-471457861.jpg"
                 },
                 {
-                    name: "Being a bigback",
-                    image: "https://t4.ftcdn.net/jpg/12/47/06/19/360_F_1247061967_On5HWP5Qgx0chLwZWkvfabsjw5GJYVLz.png"
+                    name: "Being a bigback :P",
+                    image: "https://static.vecteezy.com/system/resources/previews/067/601/025/non_2x/pixel-art-hamburger-emoji-illustration-isolated-on-white-background-vector.jpg"
                 },
                 {
                     name: "UI/UX",
