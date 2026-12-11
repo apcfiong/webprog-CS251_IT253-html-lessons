@@ -461,7 +461,8 @@ section {
 .programming-card,
 .uiux-card,
 .database-card,
-.appdev-card {
+.appdev-card,
+.hobby-card {
     background-image:
         linear-gradient(
             rgba(17, 24, 39, 0.65),
