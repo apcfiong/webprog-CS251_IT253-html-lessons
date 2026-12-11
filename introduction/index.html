@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <title>Fiona Ng // Dreamscape</title>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@400;500;600;700&family=Nunito+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/flexbox.css">
-  <link rel="stylesheet" href="css/grid.css">
-  <link rel="stylesheet" href="css/rwd.css">
+  <title>My first Vue page</title>
+    <link rel="stylesheet" href="css/style.css?version=0.1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@400;500;600;700&family=Nunito+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/flexbox.css">
+    <link rel="stylesheet" href="css/grid.css">
+    <link rel="stylesheet" href="css/rwd.css">
+    <link rel="stylesheet" href="css/food.css?version=0.1">
 </head>
 <body>
-  <script src="js/main.js" defer></script>
-  <script src="js/gallery.js" defer></script>
-  
+
+
+
 <header class="navbar">
     <button id="menuToggle" class="menu-toggle"
             type="button" aria-label="Open navigation"
@@ -28,6 +28,7 @@
     <nav id="mainNavigation" class="navigation-menu">
         <ul class="nav-links">
             <li><a href="#home">Me! Me! Me!</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
             <li><a href="#life-gallery">POV: Life</a></li>
             <!--<li><a href="#inspo-gallery">Inspo Galore</a></li>-->
         </ul>
@@ -57,16 +58,18 @@
             <b>Feel free to look around~</b>
           </p>
 
-          <div class="about-details">
-            <div class="detail-card course-card">
-                <h3>HOBBIES</h3>
-
+            <div class="about-details">
+              <div class="detail-card course-card">
+                <h3>GOALS IN LIFE</h3>
+                <p>My goals are pretty simple:</p>
                 <ul>
-                    <li>Exploring music genres</li>
-                    <li>Going places alone or with friends</li>
-                    <li>Being a bigback</li>
+                  <li>To accomplish my studies here at APC;</li>
+                  <li>To have a fulfilling job I can grow in; and</li>
+                  <li>To be able to afford a comfortable life!</li>
                 </ul>
+              </div>
             </div>
+
             <div class="detail-card music-section">
               <h3 id="musicStatus">MUSIC ♫</h3>
 
@@ -181,6 +184,26 @@
         </div>
       </section>
     </div>
+
+    <section id="hobbies" class="background-section hobbies-bg">
+      <h2 class="section-heading">Hobbies and Interests</h2>
+
+      <div id="hobbies-app">
+        <div class="hobbies-grid">
+          <figure
+            class="hobby-card"
+            v-for="hobby in hobbies"
+            :key="hobby.name"
+          >
+            <div class="hobby-image">
+              <img :src="hobby.image" :alt="hobby.name">
+            </div>
+
+            <figcaption>{{ hobby.name }}</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
 
     <section id="life-gallery" class="background-section life-bg">
       <h2 class="section-heading">
@@ -307,5 +330,10 @@
 
         <p id="viewerCaption"></p>
     </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script src="js/vue-hobbies.js"></script>
 </body>
 </html>

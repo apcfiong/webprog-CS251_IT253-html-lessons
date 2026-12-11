@@ -475,7 +475,7 @@ section {
     color: #fffdf5;
 }
 
-.course-card,
+.goals-card,
 .music-section {
     background-image:
         linear-gradient(
@@ -530,4 +530,33 @@ section {
     width: 100%;
     height: 100%;
     min-width: 0;
+}
+
+
+.hobby-card {
+    min-width: 0;
+    padding: 20px;
+    background-color: #111827;
+    color: #f9cf00;
+    border: 3px solid #111827;
+    border-radius: 12px;
+    box-shadow: 6px 6px 0 #211f3a;
+    transition: transform 0.2s ease;
+}
+
+.hobby-card:hover {
+    transform: translateY(-5px);
+}
+
+.hobby-card figcaption {
+    color: #f9cf00;
+    font-family: 'Grandstander', cursive;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.hobby-image img {
+    object-fit: contain;
+    image-rendering: pixelated;
 }

@@ -32,3 +32,10 @@
   height: 220px;
   object-fit: cover;
 }
+
+.hobbies-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
