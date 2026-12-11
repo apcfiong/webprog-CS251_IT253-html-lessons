@@ -9,7 +9,7 @@ const app = Vue.createApp({
                 },
                 {
                     name: "Art & Design",
-                    image: "https://static.vecteezy.com/system/resources/previews/077/767/885/non_2x/wooden-art-palette-with-colorful-paint-spots-pixel-art-icon-png.png"
+                    image: "https://static.vecteezy.com/system/resources/previews/009/877/662/non_2x/pixel-art-paint-palette-and-brush-icon-for-8bit-game-on-white-background-vector.jpg"
                 },
                 {
                     name: "Streaming music and shows",
@@ -21,7 +21,7 @@ const app = Vue.createApp({
                 },
                 {
                     name: "Being a bigback",
-                    image: "https://static.vecteezy.com/system/resources/previews/069/167/601/non_2x/delicious-pixelated-burger-creation-a-retro-gaming-inspired-culinary-design-on-isolated-png.png"
+                    image: "https://t4.ftcdn.net/jpg/12/47/06/19/360_F_1247061967_On5HWP5Qgx0chLwZWkvfabsjw5GJYVLz.png"
                 },
                 {
                     name: "UI/UX",
