@@ -13,7 +13,7 @@ const app = Vue.createApp({
                 },
                 {
                     name: "Streaming music and shows",
-                    image: "https://static.vecteezy.com/system/resources/thumbnails/012/132/384/small/pixel-art-headphone-earphone-red-headset-icon-for-8bit-game-on-white-background-vector.jpg"
+                    image: "https://i.pinimg.com/736x/df/06/65/df06656530336502661781218276f698.jpg"
                 },
                 {
                     name: "Travelling alone or w/ friends",
