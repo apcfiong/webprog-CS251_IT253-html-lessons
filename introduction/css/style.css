@@ -12,7 +12,7 @@ html {
 }
 
 body {
-    background-image: url("https://i.pinimg.com/1200x/ca/3f/01/ca3f01fed03ec3ad018213242712cfac.jpg");
+    background-image: url("../images/bg.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
