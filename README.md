@@ -35,7 +35,7 @@ https://www.w3schools.com/css/
 W3Schools – HTML Tutorial
 https://www.w3schools.com/html/
 
-10. W3Schools – JavaScript Tutorial
+W3Schools – JavaScript Tutorial
 https://www.w3schools.com/js/
 
 -----------
