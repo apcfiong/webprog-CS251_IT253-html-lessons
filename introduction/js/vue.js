@@ -9,7 +9,7 @@ const app = Vue.createApp({
                 },
                 {
                     name: "Art & Design",
-                    image: "https://static.vecteezy.com/system/resources/previews/009/877/662/non_2x/pixel-art-paint-palette-and-brush-icon-for-8bit-game-on-white-background-vector.jpg"
+                    image: "https://static.vecteezy.com/system/resources/thumbnails/082/233/969/small/pixel-art-art-palette-with-paintbrush-illustration-isolated-on-white-background-free-vector.jpg"
                 },
                 {
                     name: "Streaming music and shows",

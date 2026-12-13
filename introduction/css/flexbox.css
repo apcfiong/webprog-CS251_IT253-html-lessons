@@ -11,6 +11,16 @@
     min-width: 0;
 }
 
+.profile-image-frame {
+    flex: 0 0 30%;
+    max-width: 30%;
+    min-width: 0;
+    display: flex;
+    overflow: hidden;
+    background-color: #fffdf5;
+    border-radius: 15px;
+}
+
 .profile-image-frame img {
     display: block;
     width: 100%;
