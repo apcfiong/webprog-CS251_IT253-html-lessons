@@ -12,7 +12,7 @@ html {
 }
 
 body {
-    background-image: url("https://i.pinimg.com/736x/6a/27/64/6a2764a9b75b5ac1ac388d67f241af16.jpg");
+    background-image: url("https://img.freepik.com/premium-photo/nice-purple-blue-gradient-designer-square-background_7954-30392.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -147,7 +147,7 @@ main {
     pointer-events: none;
 }
 
-/* General section styles */
+/* Main section styles */
 
 section {
     width: 90%;
@@ -346,41 +346,22 @@ section {
     width: 100%;
 }
 
-/* Education card colors */
-
-.college-card {
-    background-color: #1494B0;
-}
-
-.shs-card {
-    background-color: #EF731F;
-}
-
-.achievements-card {
-    background-color: #6245BD;
-}
-
-.achievements-card p,
-.achievements-card li {
-    color: #FFF8F0;
-}
-
-/* IT experience card colors */
-
-.programming-card {
-    background-color: #1494B0;
-}
-
-.uiux-card {
-    background-color: #EF731F;
-}
-
-.database-card {
-    background-color: #6245BD;
-}
-
-.appdev-card {
-    background-color: #279F75;
+.goals-card,
+.music-section,
+.college-card,
+.shs-card,
+.achievements-card,
+.programming-card,
+.uiux-card,
+.database-card,
+.appdev-card,
+.hobby-card {
+    background-image:
+        linear-gradient(
+            rgba(17, 24, 39, 0.65),
+            rgba(17, 24, 39, 0.65)
+        ),
+        url("../images/card.jpg");
 }
 
 /* Life gallery */
