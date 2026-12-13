@@ -574,6 +574,8 @@ section {
     }
 }
 
+section,
+.section-pair,
 .hero-banner,
 .info-card,
 .detail-card,
@@ -583,6 +585,8 @@ section {
 }
 
 @media (prefers-reduced-motion: reduce) {
+    section,
+    .section-pair,
     .hero-banner,
     .info-card,
     .detail-card,
