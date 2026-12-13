@@ -564,20 +564,30 @@ section {
 
 /* Animations */
 
-.reveal {
-    opacity: 0;
-    transition: opacity 0.8s ease;
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
 }
 
-.reveal.show {
-    opacity: 1;
+.hero-banner,
+.info-card,
+.detail-card,
+.hobby-card,
+.inspo-category {
+    animation: fadeIn 0.8s ease both;
 }
-
-/* Respect reduced motion preferences */
 
 @media (prefers-reduced-motion: reduce) {
-    .reveal {
-        opacity: 1;
-        transition: none;
+    .hero-banner,
+    .info-card,
+    .detail-card,
+    .hobby-card,
+    .inspo-category {
+        animation: none;
     }
 }
