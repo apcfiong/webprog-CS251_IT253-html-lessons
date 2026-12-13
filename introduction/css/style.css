@@ -12,7 +12,12 @@ html {
 }
 
 body {
-    background-color: #2372BE;
+    background-image: url("https://i.pinimg.com/736x/6a/27/64/6a2764a9b75b5ac1ac388d67f241af16.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
     color: #30254B;
     font-family: 'Nunito Sans', sans-serif;
     font-size: 18px;
