@@ -6,7 +6,7 @@ Here were the sources I used:
 
 ------------
 
-REFERENCES / RESOURCES (Alphabetical Order)
+REFERENCES / RESOURCES
 
 Bootstrap 5 Documentation
 https://getbootstrap.com/docs/5.0/getting-started/introduction/
