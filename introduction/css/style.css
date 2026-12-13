@@ -407,6 +407,18 @@ section {
     color: #F5D34A;
 }
 
+.music-section h3 {
+    margin-bottom: 10px;
+}
+
+.music-section p {
+    margin-bottom: 15px;
+}
+
+#musicButton {
+    margin-top: 0;
+}
+
 /* Image viewer */
 
 #imageViewer.active {

@@ -30,9 +30,9 @@ document.addEventListener("DOMContentLoaded", function () {
             music.pause();
 
             musicButton.textContent = "▶ PLAY";
-            musicStatus.textContent = "PLAY MUSIC";
+            musicStatus.textContent = "MUSIC ♫";
             musicDescription.textContent =
-                "Click the button for vibes ⋆｡°✩";
+                "Click below for vibes ⋆｡°✩";
         }
     });
 
