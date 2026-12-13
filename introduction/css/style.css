@@ -12,7 +12,7 @@ html {
 }
 
 body {
-    background-image: url("https://wallpapersafari.com/image/ombre-sunset-wallpapers.jpg");
+    background-image: url("https://t3.ftcdn.net/jpg/04/39/07/10/240_F_439071021_00Lai7TdxQTqB4mSFxyaim4S4jZ5jfPa.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -62,7 +62,7 @@ img {
     gap: 6px;
 
     background-color: #30254B;
-    border: 2px solid #EF731F;
+    border: 2px solid #F5D34A;
     border-radius: 10px;
     cursor: pointer;
 }
@@ -70,7 +70,7 @@ img {
 .menu-toggle span {
     width: 23px;
     height: 3px;
-    background-color: #EF731F;
+    background-color: #F5D34A;
     border-radius: 5px;
 }
 
@@ -109,7 +109,7 @@ img {
     color: #F5D34A;
 }
 
-/* Main content and hero banner */
+/* Main content and banner */
 
 main {
     width: 100%;
@@ -121,7 +121,7 @@ main {
     height: 110px;
     margin: 30px auto 40px;
 
-    border: 3px solid #43336c;
+    border: 5px solid #43336c;
     border-radius: 15px;
     overflow: hidden;
 
@@ -154,7 +154,7 @@ section {
     max-width: 1450px;
     margin: 40px auto;
     padding: 35px;
-    background-color: #FFF8F0;
+    background-color: #cfd8ed;
     color: #43336c;
     border: 5px solid #43336c;
     border-radius: 15px;
@@ -165,7 +165,7 @@ section {
     position: relative;
     margin-bottom: 25px;
     padding-bottom: 25px;
-    color: #6245BD;
+    color: #E3208A;
     font-size: 32px;
     font-weight: bold;
     border-bottom: none;
@@ -179,7 +179,7 @@ section {
     width: 100%;
     height: 22px;
 
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='22' viewBox='0 0 60 22'%3E%3Cpath d='M0 3 C15 3 15 19 30 19 C45 19 45 3 60 3' fill='none' stroke='%236245BD' stroke-width='4'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='22' viewBox='0 0 60 22'%3E%3Cpath d='M0 3 C15 3 15 19 30 19 C45 19 45 3 60 3' fill='none' stroke='%2343336c' stroke-width='4'/%3E%3C/svg%3E");
 
     background-repeat: repeat-x;
     background-size: 60px 22px;
@@ -393,7 +393,7 @@ section {
 
 #musicButton {
     padding: 10px 20px;
-    background-color: #EF731F;
+    background-color: #6245BD;
     color: #43336c;
     border-radius: 8px;
     font-weight: bold;
